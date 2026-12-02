@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - run: node --test test/
+          node-version: 26
+      - run: node --test "test/*.test.js"
       - name: Parity fixtures are current
         run: |
           node python/tests/fixtures/make_fixtures.js
